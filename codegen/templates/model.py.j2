@@ -1,0 +1,18 @@
+from django.db import models
+from apps.core.models import BaseModel
+from django.core.validators import MinValueValidator, MaxValueValidator
+from django.utils.translation import gettext_lazy as _
+
+{% for model in models %}
+class {{ model.name }}(BaseModel):
+    {% for field in model.fields %}
+    {{ field.name }} = models.{{ field.type }}({{ field.options }})
+    {% endfor %}
+
+    def __str__(self):
+        return str(self.{{ model.fields[0].name }})
+
+    class Meta:
+        verbose_name = _("{{ model.name }}")
+        verbose_name_plural = _("{{ model.name }}")
+{% endfor %}

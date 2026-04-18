@@ -1,0 +1,7 @@
+from apps.core.api.base_view_set import BaseViewSet
+from apps.{{ app_name }}.services.{{ model_name | lower }}_service import {{ model_name }}Service
+
+class {{ model_name }}ApiViewSet(BaseViewSet):
+    require_permission_check = True
+    service_class = {{ model_name }}Service
+    require_farm_id = True

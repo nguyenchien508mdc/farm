@@ -1,0 +1,14 @@
+from django.urls import path, include
+from rest_framework.routers import DefaultRouter
+{%- for name in viewsets %}
+from . import {{ name.lower() }}_viewset
+{%- endfor %}
+
+router = DefaultRouter()
+{%- for name in viewsets %}
+router.register(r'{{ name|lower|replace("_", "-") }}s', {{ name.lower() }}_viewset.{{ name }}ApiViewSet, basename='{{ name|lower|replace("_", "-") }}s')
+{%- endfor %}
+
+urlpatterns = [
+    path('', include(router.urls)),
+]

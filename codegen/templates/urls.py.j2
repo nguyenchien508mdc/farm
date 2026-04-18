@@ -1,0 +1,11 @@
+# {{ app_name }}/urls.py
+from django.urls import path
+from django.views.generic import TemplateView
+
+app_name = "{{ app_name }}"
+
+urlpatterns = [
+    {% for url in urls %}
+    path('{{ url.path }}', {{ url.view }}.as_view(template_name='{{ url.template_name }}'), name='{{ url.name }}'),
+    {% endfor %}
+]

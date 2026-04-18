@@ -1,0 +1,17 @@
+from django.conf import settings
+from apps.core.repositories.base_abstrac import BaseAbstrac
+
+def get_{{ model_name|lower }}_repository() -> BaseAbstrac:
+    db_type = getattr(settings, "DB_TYPE", "sqlite").strip().lower()
+
+    if db_type == "mongo":
+        from apps.{{ app_name }}.repositories.{{ model_name|lower }}.mongo import Mongo{{ model_name }}Repository
+        return Mongo{{ model_name }}Repository()
+
+    elif db_type == "sqlite":
+        from apps.{{ app_name }}.repositories.{{ model_name|lower }}.sqlite import Sqlite{{ model_name }}Repository
+        return Sqlite{{ model_name }}Repository()
+
+    else:
+        from apps.{{ app_name }}.repositories.{{ model_name|lower }}.postgres import Postgres{{ model_name }}Repository
+        return Postgres{{ model_name }}Repository()

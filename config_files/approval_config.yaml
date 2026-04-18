@@ -1,0 +1,90 @@
+app_name: approval
+
+models:
+  - name: ApprovalRequest
+    fields:
+      - name: farm
+        type: ForeignKey
+        options: "to='farm.Farm', on_delete=models.CASCADE, related_name='approval_requests'"
+
+      - name: requester
+        type: ForeignKey
+        options: "to='core.User', on_delete=models.CASCADE, related_name='requests_made'"
+
+      - name: approver
+        type: ForeignKey
+        options: "to='core.User', on_delete=models.CASCADE, related_name='requests_to_approve'"
+
+      - name: status
+        type: CharField
+        options: "max_length=20, choices=STATUS_CHOICES, default='pending'"
+        verbose_name: "Trạng thái"
+
+      - name: request_date
+        type: DateTimeField
+        options: "auto_now_add=True"
+        verbose_name: "Ngày yêu cầu"
+
+      - name: approval_date
+        type: DateTimeField
+        options: "null=True, blank=True"
+        verbose_name: "Ngày phê duyệt"
+
+      - name: related_object_type
+        type: ForeignKey
+        options: "to=ContentType, on_delete=models.CASCADE"
+
+      - name: related_object_id
+        type: PositiveIntegerField
+        options: ""
+
+      - name: related_object
+        type: GenericForeignKey
+        options: "ct_field='related_object_type', fk_field='related_object_id'"
+
+      - name: notes
+        type: TextField
+        options: "blank=True"
+        verbose_name: "Ghi chú yêu cầu"
+
+      - name: response_notes
+        type: TextField
+        options: "blank=True"
+        verbose_name: "Ghi chú phản hồi"
+
+static:
+  js:
+    module:
+      name: "module.js"
+      template: "static/js/module.js.j2"
+      context: {}
+    api:
+      - name: approval_request.js
+        template: "static/js/api.js.j2"
+        context:
+          app_name: approval
+          model_name: ApprovalRequest
+    page:
+      - name: approval_request_page.js
+        template: "static/js/page.js.j2"
+        context:
+          model_name: ApprovalRequest
+        content: "// JS for ApprovalRequest Page UI"
+  css:
+    - name: style.css
+      content: "/* Styles for approval app */"
+  img:
+    - name: icon.png
+      content: ""
+
+urls:
+  - path: "approval-request/"
+    view: TemplateView
+    template_name: "blank_app.html"
+    name: "approval_request"
+
+service:
+  enabled: true
+  template: service.py.j2
+  output_dir: services
+  per_model: true

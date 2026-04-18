@@ -1,0 +1,23 @@
+from .base import Base{{ model_name }}Repository
+from {{ app_name }}.models import {{ model_name }}
+
+
+class Postgres{{ model_name }}Repository(Base{{ model_name }}Repository):
+    def get_all(self):
+        return {{ model_name }}.objects.all()
+
+    def get_by_id(self, id):
+        return {{ model_name }}.objects.filter(id=id).first()
+
+    def create(self, data):
+        return {{ model_name }}.objects.create(**data)
+
+    def update(self, id, data):
+        obj = self.get_by_id(id)
+        for key, value in data.items():
+            setattr(obj, key, value)
+        obj.save()
+        return obj
+
+    def delete(self, id):
+        return {{ model_name }}.objects.filter(id=id).delete()

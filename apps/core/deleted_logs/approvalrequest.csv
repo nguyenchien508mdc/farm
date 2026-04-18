@@ -1,0 +1,250 @@
+id,requester_id,created_at,updated_at,status,request_date,approval_date,notes,response_notes,approver_id,created_by_id,farm_id,updated_by_id,data,farm,requester,__deleted_at,__deleted_by
+23,5,2025-12-01T15:38:54+07:00,2025-12-01T15:39:02.725706,approved,2025-12-01,2025-12-01 15:39:02.722706,"Yêu cầu phê duyệt cho hành động destroy
+ Nội dung: 
+{
+  ""id"": 83,
+  ""user_id"": 38,
+  ""farm_id"": 2,
+  ""role"": ""assistant_manager"",
+  ""joined_date"": ""2025-12-01"",
+  ""is_active"": 1,
+  ""can_approve"": 0,
+  ""created_at"": ""2025-12-01T15:31:54+07:00"",
+  ""updated_at"": ""2025-12-01T15:31:54.512624"",
+  ""user"": {
+    ""id"": 38,
+    ""username"": ""user21"",
+    ""first_name"": ""a"",
+    ""last_name"": ""user21"",
+    ""email"": ""user21@gmail.com"",
+    ""phone_number"": ""0862419804"",
+    ""profile_picture"": null,
+    ""is_active"": 1,
+    ""role"": ""staff""
+  },
+  ""farm"": {
+    ""id"": 2,
+    ""name"": ""Trang tr\u1ea1i 2"",
+    ""slug"": ""trang-trai-2"",
+    ""location"": ""h\u00e0 n\u1ed9i"",
+    ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"",
+    ""is_active"": 1
+  }
+}",apps.farm.services.membership_service.FarmMembershipService:destroy,,5,2,5,"{""id"": 83, ""user_id"": 38, ""farm_id"": 2, ""role"": ""assistant_manager"", ""joined_date"": ""2025-12-01"", ""is_active"": 1, ""can_approve"": 0, ""created_at"": ""2025-12-01T15:31:54+07:00"", ""updated_at"": ""2025-12-01T15:31:54.512624"", ""user"": {""id"": 38, ""username"": ""user21"", ""first_name"": ""a"", ""last_name"": ""user21"", ""email"": ""user21@gmail.com"", ""phone_number"": ""0862419804"", ""profile_picture"": null, ""is_active"": 1, ""role"": ""staff""}, ""farm"": {""id"": 2, ""name"": ""Trang tr\u1ea1i 2"", ""slug"": ""trang-trai-2"", ""location"": ""h\u00e0 n\u1ed9i"", ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"", ""is_active"": 1}, ""service_class"": ""apps.farm.services.membership_service.FarmMembershipService""}","{'id': 2, 'name': 'Trang trại 2', 'slug': 'trang-trai-2', 'location': 'hà nội', 'area': 4500.0, 'farm_type': 'mixed', 'logo': 'media/farm_logos/logo_20251109143538_szdo24', 'established_date': '02/04/2025', 'is_active': 1, 'created_at': '2025-05-26 12:35:32.007151', 'updated_at': '2025-11-09T14:35:38.703429'}","{'id': 5, 'username': 'chien', 'first_name': 'nguyễn quang', 'last_name': 'chiến', 'email': 'admin@example.com', 'phone_number': '0862419805', 'profile_picture': 'media/user_profiles/profile_picture_20251109143428_hahtgp', 'is_active': 1, 'role': 'admin'}",2025-12-01T15:44:41.816504,5
+24,5,2025-12-01T15:45:17+07:00,2025-12-01T15:49:18.341415,approved,2025-12-01,2025-12-01 15:49:18.338445,"Yêu cầu phê duyệt cho hành động destroy
+ Nội dung: 
+{
+  ""id"": 83,
+  ""user_id"": 38,
+  ""farm_id"": 2,
+  ""role"": ""assistant_manager"",
+  ""joined_date"": ""2025-12-01"",
+  ""is_active"": 1,
+  ""can_approve"": 0,
+  ""created_at"": ""2025-12-01T15:31:54+07:00"",
+  ""updated_at"": ""2025-12-01T15:31:54.512624"",
+  ""user"": {
+    ""id"": 38,
+    ""username"": ""user21"",
+    ""first_name"": ""a"",
+    ""last_name"": ""user21"",
+    ""email"": ""user21@gmail.com"",
+    ""phone_number"": ""0862419804"",
+    ""profile_picture"": null,
+    ""is_active"": 1,
+    ""role"": ""staff""
+  },
+  ""farm"": {
+    ""id"": 2,
+    ""name"": ""Trang tr\u1ea1i 2"",
+    ""slug"": ""trang-trai-2"",
+    ""location"": ""h\u00e0 n\u1ed9i"",
+    ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"",
+    ""is_active"": 1
+  }
+}",apps.farm.services.membership_service.FarmMembershipService:destroy,,5,2,5,"{""id"": 83, ""user_id"": 38, ""farm_id"": 2, ""role"": ""assistant_manager"", ""joined_date"": ""2025-12-01"", ""is_active"": 1, ""can_approve"": 0, ""created_at"": ""2025-12-01T15:31:54+07:00"", ""updated_at"": ""2025-12-01T15:31:54.512624"", ""user"": {""id"": 38, ""username"": ""user21"", ""first_name"": ""a"", ""last_name"": ""user21"", ""email"": ""user21@gmail.com"", ""phone_number"": ""0862419804"", ""profile_picture"": null, ""is_active"": 1, ""role"": ""staff""}, ""farm"": {""id"": 2, ""name"": ""Trang tr\u1ea1i 2"", ""slug"": ""trang-trai-2"", ""location"": ""h\u00e0 n\u1ed9i"", ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"", ""is_active"": 1}, ""service_class"": ""apps.farm.services.membership_service.FarmMembershipService""}","{'id': 2, 'name': 'Trang trại 2', 'slug': 'trang-trai-2', 'location': 'hà nội', 'area': 4500.0, 'farm_type': 'mixed', 'logo': 'media/farm_logos/logo_20251109143538_szdo24', 'established_date': '02/04/2025', 'is_active': 1, 'created_at': '2025-05-26 12:35:32.007151', 'updated_at': '2025-11-09T14:35:38.703429'}","{'id': 5, 'username': 'chien', 'first_name': 'nguyễn quang', 'last_name': 'chiến', 'email': 'admin@example.com', 'phone_number': '0862419805', 'profile_picture': 'media/user_profiles/profile_picture_20251109143428_hahtgp', 'is_active': 1, 'role': 'admin'}",2025-12-01T15:58:04.988105,5
+27,5,2025-12-01T15:57:55+07:00,2025-12-01T15:58:02.751538,approved,2025-12-01,2025-12-01 15:58:02.747538,"Yêu cầu phê duyệt cho hành động destroy
+ Nội dung: 
+{
+  ""id"": 83,
+  ""user_id"": 38,
+  ""farm_id"": 2,
+  ""role"": ""assistant_manager"",
+  ""joined_date"": ""2025-12-01"",
+  ""is_active"": 1,
+  ""can_approve"": 0,
+  ""created_at"": ""2025-12-01T15:31:54+07:00"",
+  ""updated_at"": ""2025-12-01T15:31:54.512624"",
+  ""user"": {
+    ""id"": 38,
+    ""username"": ""user21"",
+    ""first_name"": ""a"",
+    ""last_name"": ""user21"",
+    ""email"": ""user21@gmail.com"",
+    ""phone_number"": ""0862419804"",
+    ""profile_picture"": null,
+    ""is_active"": 1,
+    ""role"": ""staff""
+  },
+  ""farm"": {
+    ""id"": 2,
+    ""name"": ""Trang tr\u1ea1i 2"",
+    ""slug"": ""trang-trai-2"",
+    ""location"": ""h\u00e0 n\u1ed9i"",
+    ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"",
+    ""is_active"": 1
+  }
+}",apps.farm.services.membership_service.FarmMembershipService:destroy,,5,2,5,"{""id"": 83, ""user_id"": 38, ""farm_id"": 2, ""role"": ""assistant_manager"", ""joined_date"": ""2025-12-01"", ""is_active"": 1, ""can_approve"": 0, ""created_at"": ""2025-12-01T15:31:54+07:00"", ""updated_at"": ""2025-12-01T15:31:54.512624"", ""user"": {""id"": 38, ""username"": ""user21"", ""first_name"": ""a"", ""last_name"": ""user21"", ""email"": ""user21@gmail.com"", ""phone_number"": ""0862419804"", ""profile_picture"": null, ""is_active"": 1, ""role"": ""staff""}, ""farm"": {""id"": 2, ""name"": ""Trang tr\u1ea1i 2"", ""slug"": ""trang-trai-2"", ""location"": ""h\u00e0 n\u1ed9i"", ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"", ""is_active"": 1}, ""service_class"": ""apps.farm.services.membership_service.FarmMembershipService""}","{'id': 2, 'name': 'Trang trại 2', 'slug': 'trang-trai-2', 'location': 'hà nội', 'area': 4500.0, 'farm_type': 'mixed', 'logo': 'media/farm_logos/logo_20251109143538_szdo24', 'established_date': '02/04/2025', 'is_active': 1, 'created_at': '2025-05-26 12:35:32.007151', 'updated_at': '2025-11-09T14:35:38.703429'}","{'id': 5, 'username': 'chien', 'first_name': 'nguyễn quang', 'last_name': 'chiến', 'email': 'admin@example.com', 'phone_number': '0862419805', 'profile_picture': 'media/user_profiles/profile_picture_20251109143428_hahtgp', 'is_active': 1, 'role': 'admin'}",2025-12-01T15:58:51.955577,5
+28,,2025-12-01T16:00:08+07:00,2025-12-01T16:11:47.397695,approved,2025-12-01,2025-12-01 16:11:47.392180,"Yêu cầu phê duyệt cho hành động destroy
+ Nội dung: 
+{
+  ""id"": 83,
+  ""user_id"": 38,
+  ""farm_id"": 2,
+  ""role"": ""assistant_manager"",
+  ""joined_date"": ""2025-12-01"",
+  ""is_active"": 1,
+  ""can_approve"": 0,
+  ""created_at"": ""2025-12-01T15:31:54+07:00"",
+  ""updated_at"": ""2025-12-01T15:31:54.512624"",
+  ""user"": {
+    ""id"": 38,
+    ""username"": ""user21"",
+    ""first_name"": ""a"",
+    ""last_name"": ""user21"",
+    ""email"": ""user21@gmail.com"",
+    ""phone_number"": ""0862419804"",
+    ""profile_picture"": null,
+    ""is_active"": 1,
+    ""role"": ""staff""
+  },
+  ""farm"": {
+    ""id"": 2,
+    ""name"": ""Trang tr\u1ea1i 2"",
+    ""slug"": ""trang-trai-2"",
+    ""location"": ""h\u00e0 n\u1ed9i"",
+    ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"",
+    ""is_active"": 1
+  }
+}",apps.farm.services.membership_service.FarmMembershipService:destroy,,5,,5,"{""id"": 83, ""user_id"": 38, ""farm_id"": 2, ""role"": ""assistant_manager"", ""joined_date"": ""2025-12-01"", ""is_active"": 1, ""can_approve"": 0, ""created_at"": ""2025-12-01T15:31:54+07:00"", ""updated_at"": ""2025-12-01T15:31:54.512624"", ""user"": {""id"": 38, ""username"": ""user21"", ""first_name"": ""a"", ""last_name"": ""user21"", ""email"": ""user21@gmail.com"", ""phone_number"": ""0862419804"", ""profile_picture"": null, ""is_active"": 1, ""role"": ""staff""}, ""farm"": {""id"": 2, ""name"": ""Trang tr\u1ea1i 2"", ""slug"": ""trang-trai-2"", ""location"": ""h\u00e0 n\u1ed9i"", ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"", ""is_active"": 1}, ""service_class"": ""apps.farm.services.membership_service.FarmMembershipService""}",,,2025-12-01T16:28:53.821145,5
+25,5,2025-12-01T15:49:47+07:00,2025-12-01T15:50:20.206379,approved,2025-12-01,2025-12-01 15:50:20.203319,"Yêu cầu phê duyệt cho hành động destroy
+ Nội dung: 
+{
+  ""id"": 38,
+  ""username"": ""user21"",
+  ""email"": ""user21@gmail.com"",
+  ""phone_number"": ""0862419804"",
+  ""address"": ""h\u00e0 n\u1ed9i"",
+  ""first_name"": ""a"",
+  ""last_name"": ""user21"",
+  ""role"": ""staff"",
+  ""is_active"": 1,
+  ""date_joined"": ""2025-12-01T15:31:54.500623"",
+  ""last_login"": null,
+  ""date_of_birth"": ""01/09/2025"",
+  ""is_verified"": 0,
+  ""profile_picture"": null,
+  ""is_staff"": 0,
+  ""is_superuser"": 0,
+  ""password"": ""pbkdf2_sha256$1000000$DRGAC39Aj9xEs9j5zk8SzV$tfIjPALUhObUykwiTb58L2aIl+mLXZPjIf/K/LzMp+w="",
+  ""current_farm_id"": 2,
+  ""farms"": [
+    {
+      ""id"": 2,
+      ""name"": ""Trang tr\u1ea1i 2"",
+      ""location"": ""h\u00e0 n\u1ed9i"",
+      ""area"": 4500.0,
+      ""is_active"": 1,
+      ""created_at"": ""2025-05-26 12:35:32.007151"",
+      ""updated_at"": ""2025-11-09T14:35:38.703429"",
+      ""description"": """",
+      ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"",
+      ""established_date"": ""02/04/2025"",
+      ""farm_type"": ""mixed"",
+      ""members"": [
+        {
+          ""id"": 5,
+          ""username"": ""chien"",
+          ""email"": ""admin@example.com"",
+          ""phone_number"": ""0862419805"",
+          ""first_name"": ""nguy\u1ec5n quang"",
+          ""last_name"": ""chi\u1ebfn"",
+          ""membership"": {
+            ""id"": 3,
+            ""role"": ""manager"",
+            ""joined_date"": ""2025-05-26"",
+            ""is_active"": 1,
+            ""can_approve"": 1
+          }
+        },
+        {
+          ""id"": 7,
+          ""username"": ""user2"",
+          ""email"": ""user2@gmail.com"",
+          ""phone_number"": ""0862419804"",
+          ""first_name"": ""a"",
+          ""last_name"": ""user2"",
+          ""membership"": {
+            ""id"": 18,
+            ""role"": ""assistant_manager"",
+            ""joined_date"": ""2025-07-17"",
+            ""is_active"": 1,
+            ""can_approve"": 1
+          }
+        },
+        {
+          ""id"": 17,
+          ""username"": ""user5"",
+          ""email"": ""user5@gmail.com"",
+          ""phone_number"": ""0862419805"",
+          ""first_name"": ""a"",
+          ""last_name"": ""user5"",
+          ""membership"": {
+            ""id"": 43,
+            ""role"": ""sales"",
+            ""joined_date"": ""2025-07-25"",
+            ""is_active"": 1,
+            ""can_approve"": 0
+          }
+        },
+        {
+          ""id"": 6,
+          ""username"": ""user1"",
+          ""email"": ""user1@gmail.com"",
+          ""phone_number"": ""0862419808"",
+          ""first_name"": ""a"",
+          ""last_name"": ""user1"",
+          ""membership"": {
+            ""id"": 52,
+            ""role"": ""assistant_manager"",
+            ""joined_date"": ""2025-08-20"",
+            ""is_active"": 1,
+            ""can_approve"": 1
+          }
+        },
+        {
+          ""id"": 38,
+          ""username"": ""user21"",
+          ""email"": ""user21@gmail.com"",
+          ""phone_number"": ""0862419804"",
+          ""first_name"": ""a"",
+          ""last_name"": ""user21"",
+          ""membership"": {
+            ""id"": 83,
+            ""role"": ""assistant_manager"",
+            ""joined_date"": ""2025-12-01"",
+            ""is_active"": 1,
+            ""can_approve"": 0
+          }
+        }
+      ],
+      ""current_membership"": {
+        ""id"": 83,
+        ""role"": ""assistant_manager"",
+        ""joined_date"": ""2025-12-01"",
+        ""is_active"": 1,
+        ""can_approve"": 0
+      }
+    }
+  ]
+}",apps.core.services.user_service.UserService:destroy,,5,,5,"{""id"": 38, ""username"": ""user21"", ""email"": ""user21@gmail.com"", ""phone_number"": ""0862419804"", ""address"": ""h\u00e0 n\u1ed9i"", ""first_name"": ""a"", ""last_name"": ""user21"", ""role"": ""staff"", ""is_active"": 1, ""date_joined"": ""2025-12-01T15:31:54.500623"", ""last_login"": null, ""date_of_birth"": ""01/09/2025"", ""is_verified"": 0, ""profile_picture"": null, ""is_staff"": 0, ""is_superuser"": 0, ""password"": ""pbkdf2_sha256$1000000$DRGAC39Aj9xEs9j5zk8SzV$tfIjPALUhObUykwiTb58L2aIl+mLXZPjIf/K/LzMp+w="", ""current_farm_id"": 2, ""farms"": [{""id"": 2, ""name"": ""Trang tr\u1ea1i 2"", ""location"": ""h\u00e0 n\u1ed9i"", ""area"": 4500.0, ""is_active"": 1, ""created_at"": ""2025-05-26 12:35:32.007151"", ""updated_at"": ""2025-11-09T14:35:38.703429"", ""description"": """", ""logo"": ""media/farm_logos/logo_20251109143538_szdo24"", ""established_date"": ""02/04/2025"", ""farm_type"": ""mixed"", ""members"": [{""id"": 5, ""username"": ""chien"", ""email"": ""admin@example.com"", ""phone_number"": ""0862419805"", ""first_name"": ""nguy\u1ec5n quang"", ""last_name"": ""chi\u1ebfn"", ""membership"": {""id"": 3, ""role"": ""manager"", ""joined_date"": ""2025-05-26"", ""is_active"": 1, ""can_approve"": 1}}, {""id"": 7, ""username"": ""user2"", ""email"": ""user2@gmail.com"", ""phone_number"": ""0862419804"", ""first_name"": ""a"", ""last_name"": ""user2"", ""membership"": {""id"": 18, ""role"": ""assistant_manager"", ""joined_date"": ""2025-07-17"", ""is_active"": 1, ""can_approve"": 1}}, {""id"": 17, ""username"": ""user5"", ""email"": ""user5@gmail.com"", ""phone_number"": ""0862419805"", ""first_name"": ""a"", ""last_name"": ""user5"", ""membership"": {""id"": 43, ""role"": ""sales"", ""joined_date"": ""2025-07-25"", ""is_active"": 1, ""can_approve"": 0}}, {""id"": 6, ""username"": ""user1"", ""email"": ""user1@gmail.com"", ""phone_number"": ""0862419808"", ""first_name"": ""a"", ""last_name"": ""user1"", ""membership"": {""id"": 52, ""role"": ""assistant_manager"", ""joined_date"": ""2025-08-20"", ""is_active"": 1, ""can_approve"": 1}}, {""id"": 38, ""username"": ""user21"", ""email"": ""user21@gmail.com"", ""phone_number"": ""0862419804"", ""first_name"": ""a"", ""last_name"": ""user21"", ""membership"": {""id"": 83, ""role"": ""assistant_manager"", ""joined_date"": ""2025-12-01"", ""is_active"": 1, ""can_approve"": 0}}], ""current_membership"": {""id"": 83, ""role"": ""assistant_manager"", ""joined_date"": ""2025-12-01"", ""is_active"": 1, ""can_approve"": 0}}], ""service_class"": ""apps.core.services.user_service.UserService""}",,"{'id': 5, 'username': 'chien', 'first_name': 'nguyễn quang', 'last_name': 'chiến', 'email': 'admin@example.com', 'phone_number': '0862419805', 'profile_picture': 'media/user_profiles/profile_picture_20251109143428_hahtgp', 'is_active': 1, 'role': 'admin'}",2025-12-02T21:18:50.134170,5

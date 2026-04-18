@@ -1,0 +1,164 @@
+app_name: notification
+
+models:
+  - name: Notification
+    fields:
+      - name: title
+        type: CharField
+        options: "max_length=255"
+        verbose_name: "Tiêu đề thông báo"
+
+      - name: message
+        type: TextField
+        options: ""
+        verbose_name: "Nội dung thông báo"
+
+      - name: recipient
+        type: ForeignKey
+        options: "to='core.User', null=True, blank=True, on_delete=models.CASCADE, related_name='notifications'"
+        verbose_name: "Người nhận cụ thể"
+
+      - name: target_user_role
+        type: CharField
+        options: "max_length=20, choices=Role.choices, null=True, blank=True"
+        verbose_name: "Gửi theo role hệ thống"
+
+      - name: target_farm
+        type: ForeignKey
+        options: "to='farm.Farm', null=True, blank=True, on_delete=models.CASCADE"
+        verbose_name: "Gửi cho farm cụ thể"
+
+      - name: target_farm_role
+        type: CharField
+        options: "max_length=30, choices=ROLE_CHOICES, null=True, blank=True"
+        verbose_name: "Gửi theo role trong farm"
+
+      - name: notification_type
+        type: CharField
+        options: >
+          max_length=20, 
+          choices=[
+            ('email', 'Email'), 
+            ('telegram', 'Telegram'), 
+            ('both', 'Email + Telegram')
+          ], 
+          default='email'
+        verbose_name: "Loại thông báo"
+
+      - name: status
+        type: CharField
+        options: >
+          max_length=20, 
+          choices=[
+            ('pending', 'Đang chờ'), 
+            ('sent', 'Đã gửi'), 
+            ('failed', 'Thất bại'), 
+            ('read', 'Đã đọc')
+          ],
+          default='pending'
+        verbose_name: "Trạng thái"
+
+      - name: sent_at
+        type: DateTimeField
+        options: "null=True, blank=True"
+        verbose_name: "Thời gian gửi"
+
+      - name: created_at
+        type: DateTimeField
+        options: "auto_now_add=True"
+        verbose_name: "Thời gian tạo"
+
+      - name: priority
+        type: CharField
+        options: >
+          max_length=10,
+          choices=[
+            ('low', 'Thấp'), 
+            ('normal', 'Bình thường'), 
+            ('high', 'Cao'), 
+            ('urgent', 'Khẩn cấp')
+          ],
+          default='normal'
+        verbose_name: "Độ ưu tiên"
+
+      - name: is_read
+        type: BooleanField
+        options: "default=False"
+        verbose_name: "Đã đọc"
+
+      - name: related_service_name
+        type: CharField
+        options: "max_length=100, null=True, blank=True"
+        verbose_name: "Tên service"
+        help_text: "Tên service chứa bản ghi liên quan, ví dụ: 'user', 'order', 'farm'"
+
+      - name: related_object_id
+        type: PositiveIntegerField
+        options: "null=True, blank=True"
+        verbose_name: "ID bản ghi liên quan"
+        help_text: "ID của bản ghi trong service tương ứng"
+
+      - name: related_object_name
+        type: CharField
+        options: "max_length=255, null=True, blank=True"
+        verbose_name: "Tên đối tượng liên quan"
+        help_text: "Tên để hiển thị nhanh đối tượng (ví dụ: tên người dùng, mã đơn hàng...)"
+
+      - name: expiration_date
+        type: DateTimeField
+        options: "null=True, blank=True"
+        verbose_name: "Thời hạn hiệu lực"
+        help_text: "Thời điểm thông báo hết hiệu lực (nếu có)"
+
+      - name: action_url
+        type: URLField
+        options: "max_length=500, null=True, blank=True"
+        verbose_name: "URL hành động"
+        help_text: "URL để người dùng thực hiện hành động khi nhấn vào thông báo"
+
+      - name: error_message
+        type: TextField
+        options: "null=True, blank=True"
+        verbose_name: "Thông báo lỗi"
+        help_text: "Thông tin lỗi nếu gửi thất bại"
+
+static:
+  js:
+    module:
+      name: "module.js"
+      template: "static/js/module.js.j2"
+      context: {}
+
+    api:
+      - name: notification.js
+        template: "static/js/api.js.j2"
+        context:
+          app_name: notification
+          model_name: Notification
+
+    page:
+      - name: notification_page.js
+        template: "static/js/page.js.j2"
+        context:
+          model_name: Notification
+        content: "// JS for Notification Page UI"
+
+  css:
+    - name: style.css
+      content: "/* Styles for notification app */"
+
+  img:
+    - name: icon.png
+      content: ""
+
+urls:
+  - path: "notification/"
+    view: TemplateView
+    template_name: "blank_app.html"
+    name: "notification"
+
+service:
+  enabled: true
+  template: service.py.j2
+  output_dir: services
+  per_model: true

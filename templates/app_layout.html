@@ -1,0 +1,140 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block head %}
+<link rel="stylesheet" href="{% static 'bootstrap-5.3.6-dist/css/bootstrap.min.css' %}">
+<link rel="stylesheet" href="{% static 'fontawesome-free-6.7.2-web/css/all.min.css' %}">
+<link rel="stylesheet" href="{% static 'bootstrap-icons-1.13.1/bootstrap-icons.min.css' %}">
+<link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+
+<style>
+  /* ===== BODY ===== */
+  body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+  }
+
+  /* ===== HEADER ===== */
+  .sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 1050;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  }
+
+  /* ===== MAIN WRAPPER ===== */
+  main {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    padding-top: 0;
+    /* auto updated by JS */
+  }
+
+  /* ===== SIDEBAR ===== */
+  .sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    background: #f8f9fa;
+    border-right: 1px solid #e0e0e0;
+    position: sticky;
+    top: 90px;
+    height: auto !important;
+    overflow: visible !important;
+    padding: 15px;
+  }
+
+  #sidebar-root {
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  /* ===== CONTENT AREA ===== */
+  .content-wrapper {
+    flex: 1;
+    min-width: 0;
+    padding: 20px;
+    overflow-y: auto;
+    max-height: calc(100vh - 90px);
+  }
+
+  /* ===== MOBILE ===== */
+  @media (max-width: 768px) {
+    main {
+      flex-direction: column;
+    }
+
+    .sidebar {
+      position: static;
+      width: 100%;
+      height: auto;
+      padding: 10px;
+      border-right: none;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .content-wrapper {
+      padding: 15px;
+    }
+  }
+</style>
+
+{% block extra_head %}{% endblock %}
+{% endblock %}
+
+{% block body %}
+
+<!-- ================= HEADER ================ -->
+<header class="sticky-header bg-success text-white">
+  <div id="header-root"></div>
+</header>
+
+<!-- ================= MAIN LAYOUT ================ -->
+<main>
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div id="sidebar-root"></div>
+  </aside>
+
+  <!-- CONTENT -->
+  <section class="content-wrapper">
+    <div id="alert-container" class="position-fixed bottom-0 end-0 p-3" style="z-index:1060; max-width:360px;">
+    </div>
+
+    {% block content %}{% endblock %}
+  </section>
+</main>
+
+<!-- ================= FOOTER ================ -->
+<footer class="bg-dark text-white">
+  <div id="footer-root"></div>
+</footer>
+
+<!-- ================= JS LIBRARIES ================ -->
+<script src="{% static 'jquery-3.7.1.min.js' %}"></script>
+<script src="{% static 'bootstrap-5.3.6-dist/js/bootstrap.bundle.min.js' %}"></script>
+<script src="{% static 'js/libs/chart.umd.min.js' %}"></script>
+
+<!-- ================= APP COMPONENTS ================ -->
+<script src="{% static 'js/header.js' %}" type="module"></script>
+<script src="{% static 'js/sidebar.js' %}" type="module"></script>
+<script src="{% static 'js/footer.js' %}" type="module"></script>
+
+<!-- Auto adjust padding top -->
+<script>
+  function adjustMainPadding() {
+    const header = document.querySelector('.sticky-header');
+    const main = document.querySelector('main');
+    if (header && main) {
+      main.style.paddingTop = header.offsetHeight + 'px';
+    }
+  }
+
+  window.addEventListener('load', adjustMainPadding);
+  window.addEventListener('resize', adjustMainPadding);
+</script>
+
+{% block extra_js %}{% endblock %}
+
+{% endblock %}

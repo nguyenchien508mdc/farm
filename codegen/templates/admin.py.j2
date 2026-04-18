@@ -1,0 +1,35 @@
+from django.contrib import admin
+from .models import {% for model in models %}{{ model.name }}{% if not loop.last %}, {% endif %}{% endfor %}
+
+{% for model in models %}
+@admin.register({{ model.name }})
+class {{ model.name }}Admin(admin.ModelAdmin):
+    list_display = (
+        {% for field in model.list_display %}
+        '{{ field }}',
+        {% endfor %}
+    )
+    {% if model.search_fields %}
+    search_fields = (
+        {% for f in model.search_fields %}
+        '{{ f }}',
+        {% endfor %}
+    )
+    {% endif %}
+
+    {% if model.list_filter %}
+    list_filter = (
+        {% for f in model.list_filter %}
+        '{{ f }}',
+        {% endfor %}
+    )
+    {% endif %}
+
+    {% if model.autocomplete_fields %}
+    autocomplete_fields = (
+        {% for f in model.autocomplete_fields %}
+        '{{ f }}',
+        {% endfor %}
+    )
+    {% endif %}
+{% endfor %}

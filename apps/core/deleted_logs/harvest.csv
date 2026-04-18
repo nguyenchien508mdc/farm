@@ -1,0 +1,2 @@
+id,farm_id,crop_id,harvest_date,quantity,unit,quality,notes,storage_location_id,storage,crop_type,crop,__deleted_at,__deleted_by
+2,2,2,21/11/2025,500.0,kg,medium,không,1,"{'id': 1, 'name': 'kho1', 'farm_id': 2}","{'id': 12, 'name': 'legume'}","{'id': 2, 'expected_yield': 4.0, 'notes': '', 'crop_type_id': 12}",2025-12-01T16:45:40.658547,5

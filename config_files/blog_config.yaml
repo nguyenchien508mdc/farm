@@ -1,0 +1,77 @@
+app_name: blog
+
+models:
+  - name: Post
+    fields:
+      - name: title
+        type: CharField
+        options: "max_length=255"
+      - name: content
+        type: TextField
+        options: ""
+      - name: created_at
+        type: DateTimeField
+        options: "auto_now_add=True"
+
+  - name: Comment
+    fields:
+      - name: post
+        type: ForeignKey
+        options: "to='Post', on_delete=models.CASCADE"
+      - name: content
+        type: TextField
+        options: ""
+      - name: created_at
+        type: DateTimeField
+        options: "auto_now_add=True"
+
+static:
+  js:
+    module:
+      name: "module.js"
+      template: "static/js/module.js.j2"
+      context: {}
+    api:
+      - name: post.js
+        template: "static/js/api.js.j2"
+        context:
+          app_name: blog
+          model_name: Post
+      - name: comment.js
+        template: "static/js/api.js.j2"
+        context:
+          app_name: blog
+          model_name: Comment
+    page:
+      - name: post_page.js
+        template: "static/js/page.js.j2"
+        context:
+          model_name: Post
+      - name: comment_page.js
+        template: "static/js/page.js.j2"
+        context:
+          model_name: Comment
+        content: "// JS for Comment Page UI"
+  css:
+    - name: style.css
+      content: "/* Global blog styles */"
+  img:
+    - name: logo.png
+      content: ""  # có thể để rỗng hoặc xử lý copy sau
+
+urls:
+  - path: "post/"
+    view: TemplateView
+    template_name: "blank_app.html"
+    name: "post"
+  - path: "comment/"
+    view: TemplateView
+    template_name: "blank_app.html"
+    name: "comment"
+
+service:
+  enabled: true
+  template: service.py.j2
+  output_dir: services
+  per_model: true
+
